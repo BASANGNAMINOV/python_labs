@@ -11,16 +11,6 @@
 - Добавлена проверка данных с помощью функций из ЛР8.
 - Создана консольная программа на `argparse`.
 
-### Структура проекта
-```text
-src/lab09/
-    __init__.py
-    group.py
-    cli_students.py
-data/lab09/
-    students.csv
-images/lab09/
-```
 
 ### Примеры запуска
 Команды выполняются из корневой папки проекта.
@@ -29,42 +19,44 @@ images/lab09/
 ```bash
 python -m src.lab09.cli_students add --fio "Новый Студент" --birthdate 2007-01-20 --group "БИВТ-26-6-1" --gpa 4.5
 ```
+![1](/images/lab09/add.png)
 
 Показать всех студентов:
 ```bash
 python -m src.lab09.cli_students list
 ```
+![2](/images/lab09/list2.png)
 
 Отсортировать по среднему баллу:
 ```bash
 python -m src.lab09.cli_students list --sort gpa
 ```
+![3](/images/lab09/sort2.png)
 
 Найти студента:
 ```bash
 python -m src.lab09.cli_students find --q Иван
 ```
+![4](/images/lab09/find.png)
 
 Изменить средний балл:
 ```bash
-python -m src.lab09.cli_students update --fio "Иванов Иван" --gpa 4.8
+python -m src.lab09.cli_students update --fio "Русский Иван" --gpa 4.8
 ```
+![5](/images/lab09/5.png)
 
 Удалить студента:
 ```bash
-python -m src.lab09.cli_students remove --fio "Петров Петр"
+python -m src.lab09.cli_students remove --fio "Клод Клодыч"
 ```
+![6](/images/lab09/delete.png)
 
 ### Результат
 В ходе работы создано CSV-хранилище студентов и консольная программа для управления записями. Некорректные данные не сохраняются, а повторное добавление студента с таким же ФИО запрещено.
 
 ### Итоговый файл students.csv
-```csv
-fio,birthdate,group,gpa
-Иванов Иван,2007-10-10,БИВТ-26-6-1,4.3
-Петров Петр,2007-05-15,БИВТ-26-6-1,3.8
-Сидоров Алексей,2006-12-01,БИВТ-26-6-2,4.7
-```
+
+![7](/images/lab09/image.png)
 
 ### Вывод
 В лабораторной работе были реализованы основные операции CRUD для CSV-файла. Полученные функции позволяют удобно добавлять, находить, изменять и удалять записи студентов.

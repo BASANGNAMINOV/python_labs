@@ -5,12 +5,12 @@ from src.lab08.models import make_student, format_student
 from src.lab09 import group
 
 
-DEFAULT_DB = "data/lab09/students.csv"
+PATH = "data/lab09/students.csv"
 
 
 def main():
     parser = argparse.ArgumentParser(description="База данных студентов")
-    parser.add_argument("--db", default=DEFAULT_DB, help="Путь к CSV-файлу")
+    parser.add_argument("--db", default=PATH, help="Путь к CSV-файлу")
 
     commands = parser.add_subparsers(dest="command", required=True)
 
